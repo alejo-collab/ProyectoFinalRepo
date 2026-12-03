@@ -1,0 +1,22 @@
+# STM32CubeIDE (archivos que se generan al compilar)
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.su
+*.cyclo
+.metadata/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor y sistema
+.vscode/
+Thumbs.db
+.DS_Store
