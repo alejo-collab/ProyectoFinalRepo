@@ -35,7 +35,6 @@ Autor: **Alejandro Arbeláez Molina** · alejandro.arbelaez@utp.edu.co
 | [`VisualGUI_RegadoMonitoreoAutomatico.py`](VisualGUI_RegadoMonitoreoAutomatico.py) | Interfaz Plantagotchi en Python |
 | [`requirements.txt`](requirements.txt) | Dependencias de la interfaz (`pyserial`) |
 | [`docs/INSTALACION.md`](docs/INSTALACION.md) | **Guía de instalación**: conexiones, programación de la placa y ejecución de la interfaz |
-| [`docs/Informe_Tecnico_PlantaRegado2.pdf`](docs/Informe_Tecnico_PlantaRegado2.pdf) | Informe técnico en formato IEEE |
 | [`docs/imagenes/`](docs/imagenes/) | Capturas de la interfaz |
 
 ## Entregables
