@@ -44,7 +44,7 @@ Autor: **Alejandro Arbeláez Molina** · alejandro.arbelaez@utp.edu.co
 |---|---|---|
 | 1 | Firmware completo y comentado | [`PlantaRegado2/`](PlantaRegado2/) (lógica en [`Core/Src/main.cpp`](PlantaRegado2/Core/Src/main.cpp)) |
 | 2 | GUI con instrucciones de instalación y ejecución | [`VisualGUI_RegadoMonitoreoAutomatico.py`](VisualGUI_RegadoMonitoreoAutomatico.py) · [`requirements.txt`](requirements.txt) · [`docs/INSTALACION.md`](docs/INSTALACION.md) |
-| 3 | Video de demostración (2–3 min) | [Ver video](https://youtube.com/shorts/Dz3rWgJY0aA) |
+| 3 | Video de demostración (2–3 min) | [Ver video](https://youtube.com/shorts/ljIt3Hsnsx4) |
 
 ## Inicio rápido
 
